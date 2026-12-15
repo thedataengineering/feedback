@@ -1,0 +1,37 @@
+name: A claim is wrong
+description: A cause, number, check, guarantee or tool fact that you think does not hold.
+title: "Claim: "
+labels: ["claim"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page, with the #anchor if the claim has one.
+      placeholder: https://thedataengineering.com/mechanisms/…
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim
+      description: Quote it exactly as the page says it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why you think it is wrong
+      description: Does it never hold, or only under some conditions? Which ones?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A source, a measurement, a reproduction or an incident. Say the version, scale and date where they matter.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name to credit if this changes the site. Leave empty for none.

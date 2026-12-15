@@ -1,0 +1,24 @@
+name: Something is broken or unclear
+description: A page that does not work, a broken link, or a sentence that does not make sense.
+title: "Site: "
+labels: ["site"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: https://thedataengineering.com/…
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: Only if it looks like a display problem.
+      placeholder: iPhone 15, Safari
