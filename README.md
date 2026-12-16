@@ -1,6 +1,6 @@
-# The Data Engineering: corrections and errors
+# The Data Engineering: corrections, problems and ideas
 
-This is where to tell us that something on [thedataengineering.com](https://thedataengineering.com) is wrong.
+This is where to tell us that something on [thedataengineering.com](https://thedataengineering.com) is wrong, broken or unclear, or what it should cover next.
 
 - **A claim is wrong:** a cause, a number, a check, a guarantee or a tool fact that you think does not hold, or holds only in some conditions. Quote it, say why, and give your evidence if you have it.
 - **Something is broken or unclear:** a page that does not work, a broken link, a chart that does not render, or a sentence that does not make sense.
