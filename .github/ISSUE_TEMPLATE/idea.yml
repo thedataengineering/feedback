@@ -1,0 +1,28 @@
+name: An idea or a request
+description: Something the site should cover, explain or do.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or request
+      description: A mechanism, a question, a tool, a page or a feature you would like the site to have.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would help you with
+      description: The problem you had, or what you looked for and did not find.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Only if it is about one page.
+      placeholder: https://thedataengineering.com/…
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name to credit if this changes the site. Leave empty for none.
